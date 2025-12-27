@@ -1,0 +1,10 @@
+# Abaikan file data besar
+*.csv
+*.xlsx
+
+# Abaikan folder cache Python
+__pycache__/
+
+# Abaikan environment (jika ada)
+env/
+venv/
